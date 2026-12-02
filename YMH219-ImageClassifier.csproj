@@ -15,8 +15,9 @@
     <PackageReference Include="Microsoft.ML" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.ImageAnalytics" Version="6.0.0" />
     <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
-    <!-- Microsoft'un ML.NET görüntü sınıflandırma eğitiminde önerdiği sürüm -->
-    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.3.1" />
+    <!-- ML.NET 6'nın kullandığı TensorFlow.NET ile uyumlu TensorFlow sürümü
+         (2.3.1 çok eski: TF_StringInit yok; 2.16 çok yeni: TF_StringEncodedSize kaldırılmış) -->
+    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.10.0" />
   </ItemGroup>
 
   <ItemGroup>
